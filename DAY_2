@@ -17,3 +17,128 @@ class Main
       System.out.print(a%10);
     }
 }
+
+3.Get float input from user and print it 
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+     float f=obj.nextFloat();
+     System.out.print(f);
+    }
+}
+4.Get character input from user and print it 
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+     char ch=obj.next().charAt(0);
+     System.out.print(ch);
+    }
+}
+5.// check given number equals to zero 
+//   0         Equal 
+//   4         Not Equal 
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int a=obj.nextInt();//10 
+        if(a==0)//10==0
+       System.out.print("Equal");
+       else 
+       System.out.print("Not Equal");
+    }
+}
+6.greatest of two number
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        
+       Scanner obj=new Scanner(System.in);
+       int a=obj.nextInt();
+       int b=obj.nextInt();
+       if(a>b)
+       System.out.print(a+" is greater");
+       else 
+       System.out.print(b+" is greater");
+    }
+}
+7.
+10       Positive 
+-9       Negative 
+0         Zero 
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int a=obj.nextInt();
+        if(a>0)
+        System.out.print("Positive");
+        else if(a<0)
+        System.out.print("Negative");
+        else 
+        System.out.print("Zero");
+    }
+}
+8.
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int a=obj.nextInt();
+        if(a%3==0)
+        System.out.print("DIVISIBLE BY 3");
+        else 
+        System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS "+a%3);
+    }
+}
+9.
+3       Hi 
+5       Hello 
+15      HiHello
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+  Scanner obj=new Scanner(System.in);
+  int a=obj.nextInt();
+  if(a%3==0 && a%5==0)
+  System.out.print("HiHello");
+  else if(a%3==0)
+  System.out.print("Hi");
+  else if(a%5==0)
+  System.out.print("Hello");
+    }
+}
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+   Scanner obj=new Scanner(System.in);
+   int a=obj.nextInt();
+   if(a%3==0)//15%3==0
+   System.out.print("Hi");
+  if(a%5==0)//15%5==0
+   System.out.print("Hello");
+   
+    }
+}
+10.import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int y=obj.nextInt();
+        if(y%400==0 || (y%4==0 && y %100!=0))
+        System.out.print("Leap Year");
+        else 
+        System.out.print("Not a Leap Year");
+    }
+}
