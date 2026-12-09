@@ -1,0 +1,192 @@
+0 0 0    VALID 
+23 60 0    INVALID 
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+    Scanner obj=new Scanner(System.in);
+    int h=obj.nextInt();
+    int m=obj.nextInt();
+    int s =obj.nextInt();
+    if((h>=0 && h<=23)&&(m>=0 &&m<=59)&&(s>=0 &&s<=59))
+    System.out.print("VALID");
+    else 
+    System.out.print("INVALID");
+    }
+}
+switch(condition/variablename)
+{
+    case value:
+        //set of statements
+        break;
+    default:
+    //set of statements
+}
+2.
+// 1      CSE 
+// 2      EEE 
+// 3      CSBS 
+// 4      CS 
+// 5      AIML
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n=obj.nextInt();
+        switch(n)
+        {
+            case 1:
+                System.out.print("CSE");
+                break;
+            case 2:
+                System.out.print("EEE");
+                break;
+            case 3:
+                System.out.print("CSBS");
+                break;
+            case 4:
+                System.out.print("CS");
+                break;
+            case 5:
+                System.out.print("AIML");
+                break;
+            default:
+            System.out.print("INVALID INPUT");
+        }
+    }
+}
+3.
+10 2 
++               12 
+
+12 2 
+-               10 
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int a=obj.nextInt();
+        int b=obj.nextInt();
+        char ch=obj.next().charAt(0);
+        switch(ch)
+        {
+            case '+':
+                System.out.print(a+b);
+            break;
+            case '-':
+                System.out.print(a-b);
+            break;
+            case '*':
+                System.out.print(a*b);
+            break;
+            case '/':
+                System.out.print(a/b);
+            break;
+            default:
+            System.out.print("Invalid Input");
+        }
+    }
+}
+4.
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n1=obj.nextInt();
+        int n2=obj.nextInt();
+        for(int i=n1;i<=n2;i++)
+        System.out.print(i+" ");
+    }
+}
+5.import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n=obj.nextInt();
+        for(int i=1;i<=n/2;i++)
+        {
+            if(n%i==0)
+            System.out.print(i+" ");
+        }
+        System.out.print(n);
+    }
+}
+6.import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n=obj.nextInt();
+        int f=1;
+        for(int i=1;i<=n;i++)
+        f*=i;
+        System.out.print(f);
+    }
+}
+7.5  2         1*2=2  
+               2*2=4 
+               3*2=6 
+               4*2=8
+               5*2=10
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n=obj.nextInt();//5 
+        int t=obj.nextInt();//2
+        for(int i=1;i<=n;i++)
+        System.out.println(i+"*"+t+"="+(i*t));
+    }
+}
+8.import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n=obj.nextInt();//5 
+        int t=obj.nextInt();//2
+        int ans=0;
+        for(int i=1;i<=n;i++)
+        {
+            ans=ans+t;
+        System.out.println(i+"*"+t+"="+ans);
+        }
+    }
+}
+9.import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n=obj.nextInt();//456 
+        int c=0;
+        while(n!=0)//0!=0
+        {
+            n=n/10;//4/10=0
+            c++;//c=3
+        }
+        System.out.print("No of digits :"+c);
+    }
+}
+10.import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n=obj.nextInt();//456 
+        int sum=0,d;
+        while(n!=0)//4
+        {
+            d=n%10;//4%10=4
+            sum+=d;//11+4=15
+            n=n/10;//4/10=0
+           
+        }
+        System.out.print("sum of digits :"+sum);
+    }
+}
